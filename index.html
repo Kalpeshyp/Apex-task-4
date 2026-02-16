@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <h2 class="logo">Kalpesh</h2>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="menu-toggle" id="menu-toggle">☰</div>
+      </nav>
+    </header>
+
+    <section id="about" class="section about">
+      <h1>Hello, I'm a Web Developer 👋</h1>
+      <p>
+        I build responsive and interactive websites using HTML, CSS, JavaScript,
+        and MERN stack.
+      </p>
+    </section>
+
+    <section id="projects" class="section projects">
+      <h1>My Projects</h1>
+      <div class="project-grid">
+        <div class="card">Quiz App</div>
+        <div class="card">Weather App</div>
+        <div class="card">To-Do App</div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <h1>Contact Me</h1>
+      <form id="contactForm">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+      <p id="formMessage"></p>
+    </section>
+
+    <footer>
+      <p>© 2026 Kalpesh | Built with ❤️ using HTML, CSS & JS</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
